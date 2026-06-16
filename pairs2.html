@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>pairs</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <style>
+         .paris-places{
+    padding:80px 8%;
+    background:#f5f7fa;
+}
+
+.container{
+    max-width:1200px;
+    margin:auto;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.section-title h2{
+    font-size:42px;
+    color:#222;
+    margin-bottom:15px;
+}
+
+.section-title p{
+    color:#666;
+    font-size:18px;
+}
+
+.places-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:30px;
+}
+
+.place-card{
+    background:#fff;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 10px 25px rgba(0,0,0,0.1);
+    transition:0.4s;
+}
+
+.place-card:hover{
+    transform:translateY(-10px);
+}
+
+.place-card img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+.place-content{
+    padding:25px;
+}
+
+.place-content h3{
+    font-size:24px;
+    margin-bottom:10px;
+    color:#222;
+}
+
+.place-content p{
+    color:#666;
+    line-height:1.6;
+}
+
+    </style>
+<section class="paris-places">
+    <div class="container">
+
+        <div class="section-title">
+            <h2>Top Attractions in Paris</h2>
+            <p>Discover the most iconic places to visit during your Paris vacation.</p>
+        </div>
+
+        <div class="places-grid">
+
+            <div class="place-card">
+                <img src="img2.jpg" alt="Eiffel Tower">
+                <div class="place-content">
+                    <h3>Eiffel Tower</h3>
+                    <p>The symbol of Paris offering breathtaking city views.</p>
+                </div>
+            </div>
+
+            <div class="place-card">
+                <img src="img8.jpg" alt="Louvre Museum">
+                <div class="place-content">
+                    <h3>Louvre Museum</h3>
+                    <p>Home to thousands of artworks including the Mona Lisa.</p>
+                </div>
+            </div>
+
+            <div class="place-card">
+                <img src="img4.jpg" alt="Arc de Triomphe">
+                <div class="place-content">
+                    <h3>Arc de Triomphe</h3>
+                    <p>One of Paris's most famous monuments and landmarks.</p>
+                </div>
+            </div>
+
+            <div class="place-card">
+                <img src="img3.jpg" alt="Notre Dame">
+                <div class="place-content">
+                    <h3>Notre-Dame Cathedral</h3>
+                    <p>A masterpiece of French Gothic architecture.</p>
+                </div>
+            </div>
+
+            <div class="place-card">
+                <img src="img0.jpg" alt="Seine River">
+                <div class="place-content">
+                    <h3>Seine River Cruise</h3>
+                    <p>Enjoy beautiful sightseeing along Paris's famous river.</p>
+                </div>
+            </div>
+
+            <div class="place-card">
+                <img src="img1.jpg" alt="Montmartre">
+                <div class="place-content">
+                    <h3>Montmartre</h3>
+                    <p>A charming district known for art and culture.</p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+</body>
+</html>

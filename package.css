@@ -1,0 +1,171 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f5f7fa;
+}
+
+.packages{
+    padding:80px 8%;
+    text-align:center;
+}
+
+.packages h2{
+    font-size:40px;
+    color:#222;
+    margin-bottom:10px;
+}
+
+.packages p{
+    color:#666;
+    margin-bottom:50px;
+}
+
+.package-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.package-card{
+    background:#fff;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 20px rgba(0,0,0,0.1);
+    transition:0.4s;
+}
+
+.package-card:hover{
+    transform:translateY(-10px);
+}
+
+.package-card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.package-content{
+    padding:20px;
+}
+
+.package-content h3{
+    color:#222;
+    margin-bottom:10px;
+}
+
+.package-content p{
+    margin-bottom:15px;
+    color:#777;
+}
+
+.package-content span{
+    display:block;
+    font-size:24px;
+    font-weight:bold;
+    color:#00a86b;
+    margin-bottom:20px;
+}
+
+.btn{
+    display:inline-block;
+    background:#0077ff;
+    color:#fff;
+    padding:12px 25px;
+    text-decoration:none;
+    border-radius:30px;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#0056b3;
+}*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f5f7fa;
+}
+
+.packages{
+    padding:80px 8%;
+    text-align:center;
+}
+
+.packages h2{
+    font-size:40px;
+    color:#222;
+    margin-bottom:10px;
+}
+
+.packages p{
+    color:#666;
+    margin-bottom:50px;
+}
+
+.package-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.package-card{
+    background:#fff;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 20px rgba(0,0,0,0.1);
+    transition:0.4s;
+}
+
+.package-card:hover{
+    transform:translateY(-10px);
+}
+
+.package-card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.package-content{
+    padding:20px;
+}
+
+.package-content h3{
+    color:#222;
+    margin-bottom:10px;
+}
+
+.package-content p{
+    margin-bottom:15px;
+    color:#777;
+}
+
+.package-content span{
+    display:block;
+    font-size:24px;
+    font-weight:bold;
+    color:#00a86b;
+    margin-bottom:20px;
+}
+
+.btn{
+    display:inline-block;
+    background:#0077ff;
+    color:#fff;
+    padding:12px 25px;
+    text-decoration:none;
+    border-radius:30px;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#0056b3;
+}

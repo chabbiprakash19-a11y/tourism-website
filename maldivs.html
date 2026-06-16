@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>maldivs</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<style>
+    *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+.maldives-section{
+    padding:80px 8%;
+    background:#f4fbff;
+}
+
+.heading{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.heading span{
+    background:#00a8e8;
+    color:#fff;
+    padding:8px 20px;
+    border-radius:30px;
+}
+
+.heading h2{
+    font-size:42px;
+    margin:20px 0;
+    color:#222;
+}
+
+.heading p{
+    max-width:700px;
+    margin:auto;
+    color:#666;
+    line-height:1.8;
+}
+
+.places-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+    margin-bottom:50px;
+}
+
+.place-card{
+    background:#fff;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 8px 20px rgba(0,0,0,.1);
+    transition:.4s;
+}
+
+.place-card:hover{
+    transform:translateY(-10px);
+}
+
+.place-card img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+.content{
+    padding:20px;
+}
+
+.content h3{
+    margin-bottom:10px;
+    color:#222;
+}
+
+.content p{
+    color:#666;
+}
+
+.package-details{
+    background:#fff;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+}
+
+.package-details h3{
+    margin-bottom:20px;
+}
+
+.package-details ul{
+    list-style:none;
+}
+
+.package-details ul li{
+    padding:10px 0;
+    color:#555;
+}
+
+.price{
+    margin:25px 0;
+    font-size:28px;
+    color:#00a8e8;
+    font-weight:bold;
+}
+
+.btn{
+    display:inline-block;
+    padding:14px 30px;
+    background:#00a8e8;
+    color:#fff;
+    text-decoration:none;
+    border-radius:30px;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#0077b6;
+}
+
+</style>
+<section class="maldives-section">
+
+    <div class="heading">
+        <span>Maldives Paradise</span>
+        <h2>Explore the Beauty of Maldives</h2>
+        <p>
+            Escape to the Maldives, a tropical paradise known for crystal-clear waters,
+            white sandy beaches, luxurious overwater villas, and unforgettable sunsets.
+        </p>
+    </div>
+
+    <div class="places-grid">
+
+        <div class="place-card">
+            <img src="mimg.jpg" alt="Overwater Villas">
+            <div class="content">
+                <h3>Overwater Villas</h3>
+                <p>Stay above turquoise lagoons with stunning ocean views.</p>
+            </div>
+        </div>
+
+        <div class="place-card">
+            <img src="mimg1.jpg" alt="Snorkeling">
+            <div class="content">
+                <h3>Snorkeling Adventure</h3>
+                <p>Explore colorful coral reefs and marine life.</p>
+            </div>
+        </div>
+
+        <div class="place-card">
+            <img src="mimg.jog3.webp" alt="Beach">
+            <div class="content">
+                <h3>White Sand Beaches</h3>
+                <p>Relax on some of the world's most beautiful beaches.</p>
+            </div>
+        </div>
+
+        <div class="place-card">
+            <img src="mimg4.jpg" alt="Sunset Cruise">
+            <div class="content">
+                <h3>Sunset Cruise</h3>
+                <p>Enjoy breathtaking sunsets over the Indian Ocean.</p>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="package-details">
+        <h3>Package Highlights</h3>
+
+        <ul>
+            <li>✔ Luxury Water Villa Stay</li>
+            <li>✔ Complimentary Breakfast & Dinner</li>
+            <li>✔ Snorkeling & Water Sports</li>
+            <li>✔ Sunset Dolphin Cruise</li>
+            <li>✔ Private Beach Access</li>
+            <li>✔ Airport Transfers Included</li>
+        </ul>
+
+        <div class="price">
+            Starting From <strong>₹79,999 / Person</strong>
+        </div>
+
+        <a href="#" class="btn">Book Maldives Tour</a>
+    </div>
+
+</section>
+</body>
+</html>

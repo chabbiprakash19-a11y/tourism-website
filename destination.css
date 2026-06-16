@@ -1,0 +1,86 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f5f7fa;
+}
+
+.destinations{
+    padding:80px 8%;
+}
+
+.container{
+    max-width:1200px;
+    margin:auto;
+}
+
+.destinations h2{
+    text-align:center;
+    font-size:42px;
+    color:#222;
+    margin-bottom:10px;
+}
+
+.destinations p{
+    text-align:center;
+    color:#666;
+    margin-bottom:50px;
+}
+
+.destination-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:30px;
+}
+
+.destination-card{
+    background:#fff;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 10px 25px rgba(0,0,0,0.1);
+    transition:0.4s;
+}
+
+.destination-card:hover{
+    transform:translateY(-10px);
+}
+
+.destination-card img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+.content{
+    padding:25px;
+}
+
+.content h3{
+    font-size:24px;
+    margin-bottom:10px;
+    color:#222;
+}
+
+.content p{
+    color:#777;
+    text-align:left;
+    margin-bottom:20px;
+}
+
+.content a{
+    display:inline-block;
+    text-decoration:none;
+    background:#0077ff;
+    color:#fff;
+    padding:12px 25px;
+    border-radius:30px;
+    transition:0.3s;
+}
+
+.content a:hover{
+    background:#0056b3;
+}
